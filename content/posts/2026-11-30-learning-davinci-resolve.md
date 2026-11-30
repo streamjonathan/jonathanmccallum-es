@@ -16,7 +16,9 @@ Uso Resolve Studio, la versión de pago. Corto mis vídeos en la página de Edic
 Aquí hay uno que corté yo mismo — aprender haciendo, no solo con teoría.
 
 <div class="video-narrow">
+
 [Míralo aquí](https://www.youtube.com/watch?v=o19eokf2aUg)
+
 </div>
 
 El curso del que estoy aprendiendo es gratis, de Blackmagic Design, una empresa australiana. Introducción a la edición, Parte 1 — el formador construye un tráiler entero desde un proyecto vacío, de principio a fin, en 1 hora y 9 minutos. Puedes verlo en la [página de formación de Blackmagic Design](https://www.blackmagicdesign.com/products/davinciresolve/training) o en [YouTube](https://www.youtube.com/watch?v=fYlwId_z_yU). No necesitas registrarte, y no necesitas pagar. La versión gratis de Resolve basta para seguir todo el curso.
