@@ -6,8 +6,6 @@ draft: false
 description: "Jesús dijo: «¡Ve! Que todo suceda tal como has creído.» Una lectura corta sobre el siervo del centurión y lo que Jesús dijo de la fe grande."
 ---
 
-## This is a translation — it will probably not be accurate.
-
 Read this in English: [Just Say the Word](https://jonathanmccallum.com/2026/12/03/just-say-the-word-centurions-servant/)
 
 Todos sabemos lo que es pedir ayuda por alguien que nos importa.
@@ -30,8 +28,8 @@ Léelo en Mateo 8:5-13 y Lucas 7:1-10.
 
 Sigue leyendo:
 
-- [The Centurion's Servant: Just Say the Word — Matthew 8:5-13](https://jonathanmccallum.com/2026/11/24/the-centurions-servant/)
-- [The Canaanite Woman](https://jonathanmccallum.com/2026/11/24/the-canaanite-woman/)
-- [The Servant King](https://jonathanmccallum.com/2026/11/24/the-servant-king/)
-- [The Unforgiving Servant](https://jonathanmccallum.com/2026/11/24/the-unforgiving-servant/)
-- [The Paralysed Man Through the Roof](https://jonathanmccallum.com/2026/11/24/the-paralysed-man-through-the-roof/)
+- [El siervo del centurión: di solamente la palabra — Matthew 8:5-13](https://jonathanmccallum-es.pages.dev/2026/11/24/the-centurions-servant/)
+- [La mujer cananea: aun los perrillos comen de las migajas](https://jonathanmccallum-es.pages.dev/2026/11/24/the-canaanite-woman/)
+- [El Rey siervo: les lavó los pies](https://jonathanmccallum-es.pages.dev/2026/11/24/the-servant-king/)
+- [El siervo que no perdonó: perdonado mucho, perdona poco](https://jonathanmccallum-es.pages.dev/2026/11/24/the-unforgiving-servant/)
+- [El paralítico por el tejado: lo bajaron por el techo](https://jonathanmccallum-es.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
